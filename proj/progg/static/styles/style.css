@@ -1,0 +1,13 @@
+span{
+        font-style: italic;
+        background-color: rgb(157, 106, 205);
+}
+
+.list-conteiner {
+        border-style: solid;
+        display: inline-block;
+
+}
+img {
+        float:right
+}
